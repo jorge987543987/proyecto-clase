@@ -33,7 +33,7 @@
             font-size: 18px;
         }
 
-        /* Cada elemento del índice con su desplegable */
+        /* indice no realizado por nosotros  */
         .item {
             display: inline-block;
             position: relative;
@@ -70,7 +70,7 @@
             </div>
         </div>
 
-        <button onclick="activarMusica()">🎵 Activar música</button>
+        <button onclick="activarMusica()" style="color: blue" >Activar música</button>
     </div>
 
     <div style="text-align: center; font-family: Arial; color: orange; font-size: 100px;">
@@ -81,8 +81,9 @@
 
     <font face="arial" color="white" size="5">Esta página contiene enlaces para descargar juegos pirata</font>
 
-    <p><a href="https://www.google.com/goto?url=CAESVAHEIkXXBAZ7YcJogOgPxSUvf1MhjsYsYY0lrwEyph96hUav6ZSPPCM0Tjtg7Qszb_KgVXcgKn4Qk_hOUWMGqHxGqTrDwChwaL-RU_1mJU5f-a9LbQ&gsessionid=GiJ79st9q129xliJ6X-BnTkoPuhyheJ71BBDNVD25fylj28ElsYJDg" style="color: orange;">AnkerGames</a></p>
-    <p><a href="https://www.google.com/goto?url=CAESWwHEIkXX8nv8WYdOgAqYFhQiGh4pe1kC2SVfmXSZKsrvxvHh6ryTZIaYuhgldd3Hqb4tZ_gGstVWhNHdHAUN69CAE6A9PW8DHgr-0y1EDLLqZuf3beAi03QdrVE&gsessionid=3idVueHXUatWHhklm7xYif2D95JzC5WZtZJW29A45rhXaEHwgZs7Yg" style="color: orange;">El amigos</a></p>
+    <p><button onclick="location.href='https://ankergames.net/'" style="color: blue;">AnkerGames</button></p>
+    <p><button onclick="location.href='https://elenemigos.com/'" style="color: black;">ElEnemigos</button></p>
+    <p><button onclick="location.href='https://www.elamigosgames.net/'" style="color: #FF530D;">ElAmigos</button></p>
 
     <button onclick="let f = document.getElementById('foto'); f.style.display = f.style.display === 'none' ? 'block' : 'none';" style="position: fixed; bottom: 5px; right: 5px; font-size: 9px; padding: 1px 4px;">.</button>
     <img id="foto" src="foto2.jpg" style="display: none;">
@@ -90,6 +91,16 @@
     <button onclick="let f2 = document.getElementById('foto2'); f2.style.display = f2.style.display === 'none' ? 'block' : 'none';" style="position: fixed; bottom: 5px; left: 5px; font-size: 9px; padding: 1px 4px;">.</button>
     <img id="foto2" src="foto1.jpg" width="300" style="display: none;">
 
+
+
+
+
+
+
+
+
+
+      
     <audio id="musica" loop>
         <source src="musica.mp3" type="audio/mpeg">
     </audio>
@@ -100,6 +111,7 @@
         function activarMusica() {
             audio.play();
         }
+
     </script>
 
 </body>
